@@ -1,0 +1,72 @@
+:root {
+  --primary-coffee: #8b5a2b;
+  --secondary-green: #556b2f;
+  --bg: #1c1c1c;
+}
+
+.login-container {
+  max-width: 400px;
+  margin: 100px auto;
+  padding: 20px;
+  background-color: var(--bg);
+  border: 1px solid var(--secondary-green);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  color: #fff;
+}
+
+.login-container h2 {
+  text-align: center;
+  color: var(--primary-coffee);
+}
+
+.login-container label {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--secondary-green);
+}
+
+.login-container input[type="text"],
+.login-container input[type="password"] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--secondary-green);
+  border-radius: 4px;
+  background-color: #333;
+  color: #fff;
+}
+
+.login-container input[type="submit"] {
+  width: 100%;
+  padding: 10px;
+  background-color: var(--primary-coffee);
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.login-container input[type="submit"]:hover {
+  background-color: #6f4221;
+}
+
+.login-container p {
+  text-align: center;
+}
+
+.login-container a {
+  color: var(--primary-coffee);
+  text-decoration: none;
+}
+
+.login-container a:hover {
+  text-decoration: underline;
+}
+
+.error-message {
+  color: red;
+  text-align: center;
+  margin-bottom: 15px;
+}

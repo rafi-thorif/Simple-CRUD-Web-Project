@@ -1,0 +1,21 @@
+/* =================================================================
+   BASE STYLESHEET - Global resets and foundational styles
+   ================================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #1c1c1c;
+  color: #fff;
+}

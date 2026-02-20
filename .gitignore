@@ -1,0 +1,43 @@
+# Ignore node_modules (if any)
+node_modules/
+
+# Ignore Python cache (if any)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore Composer vendor (if any)
+vendor/
+
+# Ignore environment and config files
+.env
+.env.*
+*.env
+config.php
+
+# Ignore log files
+*.log
+
+# Ignore OS generated files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE/editor folders
+.vscode/
+.idea/
+*.swp
+
+# Ignore Docker build artifacts
+*.pid
+
+# Ignore image cache/thumbnails
+public/img/menu/cache/
+public/img/products/cache/
+
+# Ignore other common files
+*.bak
+*.tmp
+
+# Ignore local directory metadata
+.directory
